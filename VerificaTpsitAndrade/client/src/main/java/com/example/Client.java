@@ -44,7 +44,9 @@ public class Client {
             switch (linea) {
                 case "view":
                     out.println("N");
-                    System.out.println(in.readLine());
+                    linea = in.readLine();
+                    linea = linea.substring(6);
+                    System.out.println(linea);
                     break;
 
                 case "buy":
